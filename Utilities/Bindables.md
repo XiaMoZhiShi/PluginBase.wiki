@@ -33,6 +33,10 @@ public class Foo
 
 暂时不支持解绑操作；将两个类型不兼容的Bindable绑在一起可能在同步更改时发生异常。
 
+***如果你在临时组件中使用`bindTo`或`onValueChanged`，请确保此组件在完成工作后其中的Bindable都能被判定为[弱引用](https://www.baeldung.com/java-weak-reference)，否则此Bindable将一直保持绑定的状态并仍然会触发`onValueChanged`。***
+
+*注：Bindable虽然实现了[IBindable](https://github.com/XiaMoZhiShi/PluginBase/blob/master/src/main/java/xiamomc/pluginbase/Bindables/IBindable.java)，但目前和其他**实现IBindable但未继承Bindable**的类不兼容，尝试绑定时将会抛出IllegalArgumentException。*
+
 ### 监测值的变化
 你可以通过`Bindable#onValueChanged()`来监测某个值的变化：
 ```Java
@@ -61,6 +65,8 @@ bindable.set(true);
 
 ### 在多个组件之间同步更改
 请参考[在Bindable中同步更改的方法](#在多个组件之间同步更改)
+
+*注：BindableList实现的是[IBindableList](https://github.com/XiaMoZhiShi/PluginBase/blob/master/src/main/java/xiamomc/pluginbase/Bindables/IBindableList.java)，和Bindable、IBindable不兼容。目前也和其他**实现IBindableList但未继承BindableList**的类不兼容。*
 
 ### 监测值的变化
 你可以通过`BindableList#onListChanged`来监测列表的变化：
