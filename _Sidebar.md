@@ -6,6 +6,6 @@
 
 ### 工具
 - [颜色工具](./Color)
-- [(WIP)Bindables](./Bindables)
+- [Bindables](./Bindables)
 - [(WIP)配置相关](./Configuration)
 - [(WIP)FormattableMessage](./FormattableMessage)
