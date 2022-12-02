@@ -52,9 +52,7 @@ private void scheduleTasks()
 }
 ```
 
-即将推出的新版PluginBase将使用`Runnable`作为参数，更新后`c -> this.randomMethod1()`将可以简化为`this::randomMethod1`。
-
-执行带参数的方法只需要将用法中的`c -> `替换为`() -> `。
+即将推出的新版PluginBase将使用`Runnable`作为参数，更新后`c -> this.randomMethod1()`将可以简化为`this::randomMethod1`，执行带参数的方法只需要将用法中的`c -> `替换为`() -> `。
 
 更新后旧的用法将仍然有效。
 
