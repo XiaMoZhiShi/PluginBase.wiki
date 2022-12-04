@@ -7,5 +7,5 @@
 ### 工具
 - [颜色工具](./Color)
 - [Bindables](./Bindables)
-- [(WIP)配置相关](./Configuration)
+- [配置相关](./Configuration)
 - [(WIP)FormattableMessage](./FormattableMessage)
